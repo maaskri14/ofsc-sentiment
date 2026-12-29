@@ -1,0 +1,40 @@
+{
+  "train_read": 9645,
+  "test_read": 2210,
+  "train_rows_overlapping_test_removed": 3,
+  "train_after_overlap": 9642,
+  "training_conflicting_keys_removed": 0,
+  "train_after_conflict_removal": 9642,
+  "train_duplicates_removed": 11,
+  "test_duplicate_rows_retained": 0,
+  "train_final": 8186,
+  "validation_final": 1445,
+  "test_final": 2210,
+  "class_counts": {
+    "train": {
+      "positive": 2207,
+      "negative": 2128,
+      "neutral": 1572,
+      "very positive": 1234,
+      "very negative": 1045
+    },
+    "validation": {
+      "positive": 390,
+      "negative": 375,
+      "neutral": 278,
+      "very positive": 218,
+      "very negative": 184
+    },
+    "test": {
+      "negative": 633,
+      "positive": 510,
+      "very positive": 399,
+      "neutral": 389,
+      "very negative": 279
+    }
+  },
+  "sha256": {
+    "data/sst5_train.csv": "76b377301d0aac28365a60f7a8c410887c059cdf5ca68a907f02b2fa10a39c2d",
+    "data/sst5_test.csv": "a6594181a6bd14921ebe292941d675a8f8f546b93d8079cb4bebd09c68a715dc"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "train_read": 41157,
+  "test_read": 3798,
+  "train_rows_overlapping_test_removed": 9,
+  "train_after_overlap": 41148,
+  "training_conflicting_keys_removed": 2,
+  "train_after_conflict_removal": 41138,
+  "train_duplicates_removed": 32,
+  "test_duplicate_rows_retained": 1,
+  "train_final": 34940,
+  "validation_final": 6166,
+  "test_final": 3798,
+  "class_counts": {
+    "train": {
+      "Positive": 9700,
+      "Negative": 8418,
+      "Neutral": 6540,
+      "Extremely Positive": 5623,
+      "Extremely Negative": 4659
+    },
+    "validation": {
+      "Positive": 1712,
+      "Negative": 1486,
+      "Neutral": 1154,
+      "Extremely Positive": 992,
+      "Extremely Negative": 822
+    },
+    "test": {
+      "Negative": 1041,
+      "Positive": 947,
+      "Neutral": 619,
+      "Extremely Positive": 599,
+      "Extremely Negative": 592
+    }
+  },
+  "sha256": {
+    "data/Corona_NLP_train.csv": "684ff5f7382c7de2a3beb06fdc8d15520ab982f08b8124254b0c62586d146915",
+    "data/Corona_NLP_test.csv": "73ae36853128f9013c1c44b219ffe61aa7c6b8bc643b1566f97564a454a42dd2"
+  }
+}

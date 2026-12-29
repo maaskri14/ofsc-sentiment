@@ -1,0 +1,11 @@
+data/
+runs/
+logs_*.txt
+*.pt
+*.safetensors
+*.bin
+__pycache__/
+.env
+*.zip
+bertweet-base/
+info_todo.txt

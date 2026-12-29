@@ -1,0 +1,40 @@
+{
+  "train_read": 50000,
+  "test_read": 10000,
+  "train_rows_overlapping_test_removed": 0,
+  "train_after_overlap": 50000,
+  "training_conflicting_keys_removed": 1,
+  "train_after_conflict_removal": 49998,
+  "train_duplicates_removed": 0,
+  "test_duplicate_rows_retained": 0,
+  "train_final": 42498,
+  "validation_final": 7500,
+  "test_final": 10000,
+  "class_counts": {
+    "train": {
+      "3 star": 8500,
+      "2 star": 8500,
+      "1 star": 8500,
+      "4 star": 8499,
+      "5 star": 8499
+    },
+    "validation": {
+      "5 star": 1500,
+      "4 star": 1500,
+      "2 star": 1500,
+      "1 star": 1500,
+      "3 star": 1500
+    },
+    "test": {
+      "1 star": 2000,
+      "2 star": 2000,
+      "3 star": 2000,
+      "4 star": 2000,
+      "5 star": 2000
+    }
+  },
+  "sha256": {
+    "data/yelp5_train.csv": "90381a6dd2c6d9c57e00f01517d43b4c0d03c43ca044109cb969c7cb4ad8e849",
+    "data/yelp5_test.csv": "a5ed46bb025b11784bc74e8132f2df4c3c7f1f28d2c68d9dd4982e63726dd6ae"
+  }
+}
