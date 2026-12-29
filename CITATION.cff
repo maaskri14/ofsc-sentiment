@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "OFSC: code for polarity-intensity supervision and ordinal objectives in five-class sentiment analysis"
+version: 1.0.0
+date-released: 2026-12-29
+license: MIT
+authors:
+  - family-names: "Maaskri"
+    given-names: "M."
+    email: "moustafa.maaskri@univ-tiaret.dz"
+    affiliation: "Ibn Khaldoun University, Tiaret, Algeria"
+  - family-names: "Meghazi"
+    given-names: "HM."
+    affiliation: "Ibn Khaldoun University, Tiaret, Algeria"
+  - family-names: "Goismi"
+    given-names: "M."
+    affiliation: "Ibn Khaldoun University, Tiaret, Algeria"
+  - family-names: "Seghier"
+    given-names: "D."
+    affiliation: "Ibn Khaldoun University, Tiaret, Algeria"
+  - family-names: "Debbab"
+    given-names: "M."
+    affiliation: "Ibn Khaldoun University, Tiaret, Algeria"
+repository-code: "https://github.com/maaskri14/ofsc-sentiment"
+keywords:
+  - sentiment analysis
+  - ordinal learning
+  - polarity and intensity
+  - consistency regularization
+# After the Zenodo release, add:
+# doi: 10.5281/zenodo.XXXXXXX
